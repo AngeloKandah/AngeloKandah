@@ -1,25 +1,12 @@
 Disclaimer: I do not condone these jokes, they are from a collection of jokes I found.
 
-Fortification
+Immigration - Problem, or Not? I
 
-Knock,knock....
+California Version
 
-Who's there?
+The latest telephone poll taken by the California Governor's office asked whether people who live in California think illegal immigration is a serious problem:
 
-Fortification.
+29% of respondents answered: 'Yes, it is a serious problem.'
 
-Fortification who?
-
-Fortification, we're going to Miami.
----------------------------------------------
-Knock,knock....
-
-Who's there?
-
-Carl.
-
-Carl who?
-
-Carl get you there faster than a bike.
------------------------------------------------
+71% of respondents answered: 'No es un problema serio.'
 
