@@ -1,12 +1,6 @@
 Disclaimer: I do not condone these jokes, they are from a collection of jokes I found.
 
-Immigration - Problem, or Not? I
+Ark and Titanic
 
-California Version
-
-The latest telephone poll taken by the California Governor's office asked whether people who live in California think illegal immigration is a serious problem:
-
-29% of respondents answered: 'Yes, it is a serious problem.'
-
-71% of respondents answered: 'No es un problema serio.'
+Professionals built the Titanic. An amateur built the ark.
 
