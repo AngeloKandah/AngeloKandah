@@ -1,6 +1,7 @@
 Disclaimer: I do not condone these jokes, they are from a collection of jokes I found.
 
-Ark and Titanic
+Religious Teacher
 
-Professionals built the Titanic. An amateur built the ark.
+Little Katie was at Sunday school one day. The teacher asked the class 'Who is someone in your life that worships God by always speaking His name?'
+    Little Katie raised her hand and said 'The fifth grade teacher at my school! Every time we pass by her room on the way to art I hear her say 'I swear to God I have the worst behaved class in the world!'
 
