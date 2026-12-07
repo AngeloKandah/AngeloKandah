@@ -1,6 +1,6 @@
 Disclaimer: I do not condone these jokes, they are from a collection of jokes I found.
 
-Yo Momma So Ugly
+Ole is So Cheap...
 
-Yo momma so ugly they renamed 'Halloween' 'Yo-momma-ween'.
+Ole is so cheap that after his airplane landed safely he grumbled, 'Vell, dere gose five dollars down da drain for dat flight insurance!'
 
