@@ -1,6 +1,6 @@
 Disclaimer: I do not condone these jokes, they are from a collection of jokes I found.
 
-Ole is So Cheap...
+Long Time
 
-Ole is so cheap that after his airplane landed safely he grumbled, 'Vell, dere gose five dollars down da drain for dat flight insurance!'
+Yo Mama's so stupid, it takes her two hours to watch 60 Minutes!
 
