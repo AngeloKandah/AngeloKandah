@@ -1,6 +1,10 @@
 Disclaimer: I do not condone these jokes, they are from a collection of jokes I found.
 
-Long Time
+Difference Between Penis and Bread
 
-Yo Mama's so stupid, it takes her two hours to watch 60 Minutes!
+Dad: Son what is the difference a penis and a loaf of bread? 
+
+Son: I don't know. 
+
+Dad: Then remind me to never send you to the store for a loaf of bread.
 
