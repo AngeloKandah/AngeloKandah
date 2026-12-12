@@ -1,18 +1,8 @@
 Disclaimer: I do not condone these jokes, they are from a collection of jokes I found.
 
-Dentists
+The Curse
 
-A guy and a girl meet at a bar. They get along so well that they decide to go to the girl's place. A few drinks later, the guy takes off his shirt and then washes his hands. He then takes of his trousers and washes his hands again. 
+There once was a village, it was powerful and had the strongest warriors, one day, a tourist goes to them and says they were cowards, they yelled and beat him, but finally, the tourist said, 'This book says that the Paccachu are selfish people who steal, and are cannibals.' The villagers looking at the book scream and run around the village. One man however, looks at the book and laughs. The man stays where he is and doesn't panic like his fellow village.
 
-The girl has been watching him and says, 'You must be a dentist.' 
-
-The guy, surprised, says 'Yes....how did you figure that out?' 
-
-'Easy,' she replied, 'you keep washing your hands.' 
-
-One thing led to another and they make love. After they were done, the girl says, 'You must be a good dentist.' 
-
-The guy, now with a boosted ego says, 'Sure, I'm a good dentist, How did you figure that out?' 
-
-'Didn't feel a thing!'
+The tourist, finally gathering enough courage asks him, 'How come your not scared?' The man smirks and replies, 'I can't read.'
 
