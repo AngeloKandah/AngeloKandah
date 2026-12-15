@@ -1,10 +1,14 @@
 Disclaimer: I do not condone these jokes, they are from a collection of jokes I found.
 
-Star Trek
+The Doctor
 
-One day, George W. Bush was leaving a very interesting meeting of the United Nations. Once stepping outside, he was met by the Iraqi ambassador, and he started to talk to George.  
+One night a man knocked at the doctor's door. When the door opened -
 
-'You know, George, my children are here on this trip with me to the States, and they have gained interest in your television programs.  They have especially like the television show Star Trek, although one thing is bothering them about it...The show shows how the races of the Earth can come together in the starship Enterprise, although, they have never seen an Iraqi citizen aboard the ship, and they were just wondering; Why is that?'
+Doctor : What is the matter?
 
-George chuckles a little and gives him a short answer to his question.  'Because it takes place in the FUTURE!'
+The man : Doctor,a dog bit my leg.
+
+Doctor : Don't you know that I don't see patients after 9 pm?
+
+The man : I know that very well.Perhaps the dog was not aware of it.
 
