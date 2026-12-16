@@ -1,14 +1,7 @@
 Disclaimer: I do not condone these jokes, they are from a collection of jokes I found.
 
-The Doctor
+Voodoo Dick
 
-One night a man knocked at the doctor's door. When the door opened -
-
-Doctor : What is the matter?
-
-The man : Doctor,a dog bit my leg.
-
-Doctor : Don't you know that I don't see patients after 9 pm?
-
-The man : I know that very well.Perhaps the dog was not aware of it.
+A man was about to die, so he went to a black magic store to get a voodoo dick. The man at the store said, 'It works. Anything you tell it to go to, it goes. So your wife can just say, 'Voodoo dick, my pussy.''
+The man buys it and gives it to his wife. She says, 'Voodoo dick, my pussy.' It goes in and starts screwing. But she doesn't know how to get it out. So she speeds to the hospital, but a cop catches her. He says, 'What's the hurry?' She says, 'There's a voodoo dick stuck in my pussy.' The cop says, 'Voodoo dick, my ass!'
 
