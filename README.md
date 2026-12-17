@@ -1,7 +1,12 @@
 Disclaimer: I do not condone these jokes, they are from a collection of jokes I found.
 
-Voodoo Dick
+A Religious Bear
 
-A man was about to die, so he went to a black magic store to get a voodoo dick. The man at the store said, 'It works. Anything you tell it to go to, it goes. So your wife can just say, 'Voodoo dick, my pussy.''
-The man buys it and gives it to his wife. She says, 'Voodoo dick, my pussy.' It goes in and starts screwing. But she doesn't know how to get it out. So she speeds to the hospital, but a cop catches her. He says, 'What's the hurry?' She says, 'There's a voodoo dick stuck in my pussy.' The cop says, 'Voodoo dick, my ass!'
+In the middle of a forest, there was a hunter who was suddenly confronted by a huge, mean bear. In his fear, all attempts to shoot the bear were unsuccessful. Finally, he turned and ran as fast as he could.
+
+The hunter ran and ran and ran, until he ended up at the edge of a very steep cliff. His hopes were dim. Seeing no way out of his predicament, and with the bear closing in rather quickly, the hunter got down on his knees, opened his arms, and exclaimed, 'Dear God! Please give this bear some religion!'
+
+The skies darkened and there was lightning in the air. Just a few feet short of the hunter, the bear came to an abrupt stop, and glanced around, somewhat confused.
+
+Suddenly, the bear looked up into the sky and said, 'Thank you, God, for the food I'm about to receive....'
 
