@@ -1,12 +1,15 @@
 Disclaimer: I do not condone these jokes, they are from a collection of jokes I found.
 
-A Religious Bear
+A Night In The Barn
 
-In the middle of a forest, there was a hunter who was suddenly confronted by a huge, mean bear. In his fear, all attempts to shoot the bear were unsuccessful. Finally, he turned and ran as fast as he could.
+A  lawyer and two friends--a Rabbi, and a Hindu holy man--had car trouble in the countryside and asked to spend the night with a farmer. 
 
-The hunter ran and ran and ran, until he ended up at the edge of a very steep cliff. His hopes were dim. Seeing no way out of his predicament, and with the bear closing in rather quickly, the hunter got down on his knees, opened his arms, and exclaimed, 'Dear God! Please give this bear some religion!'
+The farmer said, 'There might be a problem. You see, I only have room for two to sleep in the house. So one of you must sleep in the barn.' 
 
-The skies darkened and there was lightning in the air. Just a few feet short of the hunter, the bear came to an abrupt stop, and glanced around, somewhat confused.
+'No problem,' chimed the Rabbi. 'My people wandered in the desert for forty years. I am humble enough to sleep in the barn for one evening.' With that he departed to the barn, and the others bedded down for the night. 
 
-Suddenly, the bear looked up into the sky and said, 'Thank you, God, for the food I'm about to receive....'
+Moments later a knock was heard at the door; the farmer opened the door. There stood the Rabbi from the barn. 'What's wrong?' asked the farmer. He replied, 'I am grateful to you, but I just can't sleep in the barn. There is a pig in the barn, and my faith believes that is an unclean animal.' 
+His Hindu friend agrees to swap places with him. But a few minutes later the same scene reoccurs. There is a knock on the door. 'What's wrong?' the farmer asks. The Hindu holy man replies, 'I, too, am grateful for your helping us out, but there is a cow in the barn. In my country cows are considered sacred and I can't sleep on holy ground!' 
+
+That left only the lawyer to make the change. He grumbled and complained, but went out to the barn. Moments later there was another knock on the farmer's door. Frustrated and tired, the farmer opens the door, and there stood the pig and the cow.
 
