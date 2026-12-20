@@ -1,10 +1,10 @@
 Disclaimer: I do not condone these jokes, they are from a collection of jokes I found.
 
-Calming Your Son
+5 Counterproductive Pick-Up Lines
 
-In the supermarket was a man pushing a cart which contained a screaming, bellowing baby. The gentleman kept repeating softly, 'Don't get excited, Albert; don't scream, Albert; don't yell, Albert; keep calm, Albert.' 
-
-A woman standing next to him said, 'You certainly are to be commended for trying to soothe your son, Albert.' 
-
-The man looked at her and said, 'Lady, I'm Albert.'
+1) If you and I were squirrels, I could bust a nut in your hole.
+2) How do you like your eggs: fried, scrambled or fertilized? 
+3) My love for you is like diarrhea; I just can't hold it in. 
+4) If your right leg was Thanksgiving, and your left leg was Christmas, then could I meet you between the holidays? 
+5) How about we play lion and lion tamer? You hold your mouth open, and I'll give you the meat.
 
