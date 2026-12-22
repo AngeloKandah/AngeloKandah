@@ -1,10 +1,24 @@
 Disclaimer: I do not condone these jokes, they are from a collection of jokes I found.
 
-5 Counterproductive Pick-Up Lines
+Precious
 
-1) If you and I were squirrels, I could bust a nut in your hole.
-2) How do you like your eggs: fried, scrambled or fertilized? 
-3) My love for you is like diarrhea; I just can't hold it in. 
-4) If your right leg was Thanksgiving, and your left leg was Christmas, then could I meet you between the holidays? 
-5) How about we play lion and lion tamer? You hold your mouth open, and I'll give you the meat.
+Miss Annabell had just returned from her big trip to New York City and was having refreshments on the front porch of her daddy's mansion with her southern belle friends. She tells them the stories of her trip as they stare spellbound. 'You just wouldn't believe what they have there in New York City,' says Miss Annabell. 'They have men there who kiss other men on the lips.'
+
+Miss Annabell's friends fan themselves and say, 'Oh my! Oh my!'
+
+'They call them homosexuals,' proclaims Miss Annabell.
+
+'Oh my! Oh my,' proclaim the girls as they fan themselves.
+
+'They also have women there in New York City who kiss other women on the lips!'
+
+'Oh my! Oh my,' exclaim the girls. 'What do they call them?' they ask.
+
+'They call them lesbians,' says Miss Annabell.
+
+'They also have men who kiss women between the legs, there in New York City,' sighs Miss Annabell.
+
+'Oh my! Oh my! Oh my,' exclaim the girls as the sit on the edge of their chairs and fan themselves even faster. 'What do they call them?' they ask in unison.
+
+Miss Annabell leans forward and says in a hush, 'Why when I caught my breath, I called him Precious.'
 
