@@ -1,24 +1,26 @@
 Disclaimer: I do not condone these jokes, they are from a collection of jokes I found.
 
-Precious
+Cra-Z Laws:Colorado
 
-Miss Annabell had just returned from her big trip to New York City and was having refreshments on the front porch of her daddy's mansion with her southern belle friends. She tells them the stories of her trip as they stare spellbound. 'You just wouldn't believe what they have there in New York City,' says Miss Annabell. 'They have men there who kiss other men on the lips.'
-
-Miss Annabell's friends fan themselves and say, 'Oh my! Oh my!'
-
-'They call them homosexuals,' proclaims Miss Annabell.
-
-'Oh my! Oh my,' proclaim the girls as they fan themselves.
-
-'They also have women there in New York City who kiss other women on the lips!'
-
-'Oh my! Oh my,' exclaim the girls. 'What do they call them?' they ask.
-
-'They call them lesbians,' says Miss Annabell.
-
-'They also have men who kiss women between the legs, there in New York City,' sighs Miss Annabell.
-
-'Oh my! Oh my! Oh my,' exclaim the girls as the sit on the edge of their chairs and fan themselves even faster. 'What do they call them?' they ask in unison.
-
-Miss Annabell leans forward and says in a hush, 'Why when I caught my breath, I called him Precious.'
+Colorado
+â¢ Car dealers may not show cars on a Sunday. 
+â¢ Colorado law requires that wine be sold in containers of at least 24 ounces and spirits in containers at least a fifth of a gallon. But, at the same time, it also decrees that no alcohol beverage can be stored in hotel minibars in anything larger than miniature containers.
+â¢ Colorado Springs: It is permissible to wear a holstered six-gun within city limits, except on Sunday, Election Day, or holidays. 
+â¢ Crippe Creek: It is illegal to bring your horse or pack mule above the ground floor of any building. 
+â¢ Denver: The dog catcher must notify dogs of impounding by posting, for three consecutive days, a notice on a tree in the city park and along a public road running through said park; It is unlawful to lend your vacuum cleaner to your next-door neighbor; It is illegal to mistreat rats; You may not drive a black car on Sundays. 
+â¢ Durango: It is illegal to go in public dressed in clothes 'unbecoming' on one's sex. 
+â¢ Have you ever had the urge to rip the tag from a pillow or mattress, despite the warning of dire penalties? Well, it's perfectly legal now, if you live in Colorado. The Governor formalized the law by gleefully tearing a label from a pillow at his office. 'I've been worrying about the mattress inspector jumping through the window for years,' he said.
+â¢ In Colorado it's now legal to remove the furniture tags that say, 'Do Not Remove Under Penalty of Law.' 
+â¢ In Denver, Colorado it is illegal for Barber's to give massages to nude customers unless it is for instructional purposes. 
+â¢ In Denver, it is unlawful to lend your vacuum cleaner to your next door neighbor.
+â¢ It is against the law in Pueblo, Colorado, to raise or permit a dandelion to grow within the city limits.
+â¢ It is illegal for a woman wearing a red dress to be out on the streets after 7 PM.
+â¢ It is illegal for liquor stores to sell food or grocery stores to sell any alcohol except beer that is at most 3.2% alcohol. 
+â¢ It is illegal to ride a horse while under the influence.
+â¢ It is illegal to mistreat rats in Denver. 
+â¢ Logan County: It is illegal for a man to kiss a woman while she is asleep. 
+â¢ No liquor may be sold on Sundays or election days. 
+â¢ Pueblo: It is illegal to let a dandelion grow within the city limits. 
+â¢ Sterling: Cats may not run loose without having been fit with a taillight.
+â¢ Tags may be ripped off of pillows and mattresses.
 
