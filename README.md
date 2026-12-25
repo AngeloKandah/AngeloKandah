@@ -1,8 +1,6 @@
 Disclaimer: I do not condone these jokes, they are from a collection of jokes I found.
 
-Headline
+IRS
 
-Actual Newspaper Headline:
-
-Kids Make Great Snacks For Teachers.
+IRS... we've got what it takes, to take what you've got
 
