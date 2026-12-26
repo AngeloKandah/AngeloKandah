@@ -1,6 +1,10 @@
 Disclaimer: I do not condone these jokes, they are from a collection of jokes I found.
 
-IRS
+Friends
 
-IRS... we've got what it takes, to take what you've got
+Good friends are the ones who will bail you out of jail.
+
+But...
+
+TRUE friends are the ones who wil be sitting next to you in prison and say, 'You know, we sure messed up there, buddy!'
 
