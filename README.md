@@ -1,11 +1,40 @@
 Disclaimer: I do not condone these jokes, they are from a collection of jokes I found.
 
-Deep Sleeper
+A Job Application
 
-A man stepped onto the overnight train and told the conductor, 'I need you to wake me up in Philadelphia. I'm a deep sleeper and can be ornery when I get up, but no matter what, I want you to help me make that stop. Here's $100 to make sure.'
+This is an actual job application!
 
-The conductor agreed. The man fell asleep, and when he awoke he heard the announcement that the train was approaching New York. Furious, he collared the conductor. 'I gave you $100 to make sure I got off in Philadelphia, you worthless fool!'
+NAME: Greg Bulmash 
 
-'Wow,' another passenger said to his traveling companion. 'Is that guy ever mad!'
-'Yeah,' his companion replied. 'But not half as mad as that guy they forced off the train in Philadelphia.'
+DESIRED POSITION: Reclining. HA But seriously, whatever's available. If I was in a position to be picky, I wouldn't be applying here in the first place. 
+
+DESIRED SALARY: $185,000 a year plus stock options and a Michael Ovitz style severance package. If that's not possible make an offer and we can haggle. 
+
+EDUCATION: Yes. 
+
+LAST POSITION HELD: Target for middle management hostility. 
+
+SALARY: Less than I'm worth. 
+
+MOST NOTABLE ACHIEVEMENT: My incredible collection of stolen pens and post-it notes. 
+
+REASON FOR LEAVING: It sucked. 
+
+HOURS AVAILABLE TO WORK: Any. 
+
+PREFERRED HOURS: 1:30-3:30 p.m., Monday, Tuesday, and Thursday. 
+
+DO YOU HAVE ANY SPECIAL SKILLS?: Yes, but they're better suited to a more intimate environment. 
+
+MAY WE CONTACT YOUR CURRENT EMPLOYER?: If I had one, would I be here? 
+
+DO YOU HAVE A CAR?: I think the more appropriate question here would be 'Do you have a car that runs?' 
+
+HAVE YOU RECEIVED ANY SPECIAL AWARDS OR RECOGNITION?: I may already be a winner of the Publishers Clearinghouse Sweepstakes. 
+
+DO YOU SMOKE?: Only when set on fire. 
+
+WHAT WOULD YOU LIKE TO BE DOING IN FIVE YEARS?: Living in the Bahamas with a fabulously wealthy super model who thinks I'm the greatest thing since sliced bread. Actually, I'd like to be doing that now. 
+
+DO YOU CERTIFY THAT THE ABOVE IS TRUE AND COMPLETE TO THE BEST OF YOUR KNOWLEDGE?: No, but I dare you to prove otherwise.
 
